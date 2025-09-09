@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Position Demo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      height: 2000px; /* for scrolling */
+    }
+
+    .box {
+      width: 200px;
+      height: 100px;
+      margin: 20px;
+      padding: 20px;
+color: white;
+    }
+
+    .static {
+      background: teal;
+      position: static; /* default */
+    }
+
+    .relative {
+      background: orange;
+      position: relative;
+      top: 20px;   /* shifts 20px down */
+      left: 40px;  /* shifts 40px right */
+    }
+
+    .absolute {
+      background: purple;
+      position: absolute;
+      top: 200px;  /* relative to body here */
+      left: 300px;
+    }
+
+    .fixed {
+      background: crimson;
+      position: fixed;
+      bottom: 20px;  /* sticks to bottom-right */
+      right: 20px;
+    }
+
+    .sticky {
+      background: green;
+      position: sticky;
+      top: 0;  /* sticks at the top while scrolling */
+    }
+ </style>
+ </head>
+<body>
+<div class="box static">Static</div>
+  <div class="box relative">Relative</div>
+  <div class="box absolute">Absolute</div>
+  <div class="box sticky">Sticky (scroll to test)</div>
+  <div class="box fixed">Fixed (always visible)</div>
+
+</body>
+</html>
+
+
